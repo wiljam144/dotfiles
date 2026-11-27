@@ -1,0 +1,9 @@
+[font]
+#normal = { family = "Terminus", style = "Regular"}
+normal = { family = "Go Mono", style = "Regular"}
+#normal = { family = "Iosevka Custom", style = "Light"}
+size = 12
+
+[colors.primary]
+foreground = "#dde1e7"
+background = "#1e2229"

@@ -1,0 +1,38 @@
+window {
+	width: 30%;
+	padding: 20;
+}
+
+inputbar {
+	border: 4;
+	padding: 4;
+}
+
+listview {
+	lines: 15;
+}
+
+element-text {
+	padding: 4;
+	highlight: underline;
+}
+
+entry,
+mainbox,
+case-indicator,
+message,
+textbox,
+listview,
+element,
+element-text,
+inputbar,
+window,
+prompt {
+	background-color: #38404f;
+	border-color: #38404f;
+	text-color: #dde1e7;
+}
+
+element-text selected {
+	background-color: #2a2f38;
+}
